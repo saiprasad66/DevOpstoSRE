@@ -1,0 +1,64 @@
+1. Embrace Risk
+Perfect reliability is too expensive and slows innovation.
+Define an acceptable level of risk instead of aiming for 100% uptime.
+Use error budgets to balance reliability vs feature velocity.
+
+
+2. Define Service Level Objectives (SLOs)
+Clearly define measurable reliability targets.
+Built on:
+SLI (Service Level Indicator): What you measure (latency, availability).
+SLO: Target goal (e.g., 99.9% uptime).
+
+
+Helps align engineering decisions with business expectations.
+
+
+3. Eliminate Toil
+Toil = repetitive, manual, non-scalable operational work.
+Examples: manual restarts, repetitive alerts, routine checks.
+Goal: automate everything possible to improve efficiency and reduce burnout.
+
+
+4. Automation
+Automate provisioning, deployments, incident responses, and scaling.
+Improves:
+Consistency
+Reliability
+Speed
+
+Forms the backbone of scalable operations.
+
+
+5. Monitoring and Observability
+Continuously monitor system health.
+Focus on actionable alerts rather than noisy metrics.
+Use the “golden signals”:
+Latency
+Traffic
+Errors
+Saturation
+
+
+
+6. Release Engineering
+Build reliable, repeatable release processes.
+Use:
+CI/CD pipelines
+Canary releases
+Rollbacks
+
+
+Aim for safe and frequent deployments.
+
+
+7. Keep Systems Simple
+Simplicity reduces failure points.
+Avoid unnecessary complexity in:
+
+Architecture
+Tools
+Processes
+
+
+Easier systems are more reliable and easier to maintain.
